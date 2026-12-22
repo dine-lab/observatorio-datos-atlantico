@@ -24,7 +24,7 @@ Pipeline en Python que descarga, limpia y analiza los registros de **hurto de mo
 ## Cómo usarlo
 
 ```bash
-git clone https://github.com/TU_USUARIO/observatorio-datos-atlantico.git
+git clone https://github.com/dine-lab/observatorio-datos-atlantico.git
 cd observatorio-datos-atlantico
 python -m venv .venv
 .venv\Scripts\Activate.ps1      # Windows (en Mac/Linux: source .venv/bin/activate)
